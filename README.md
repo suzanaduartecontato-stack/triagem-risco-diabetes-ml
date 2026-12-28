@@ -1,4 +1,4 @@
-# 🩺 Triagem de Risco para Progressão de Diabetes com Machine Learning
+#  Triagem de Risco para Progressão de Diabetes com Machine Learning
 
 Projeto prático e independente de **Ciência de Dados aplicada à Saúde e Atenção Farmacêutica**, desenvolvido em **Python** para apoiar a estratificação de pacientes com maior risco de progressão do diabetes a partir de parâmetros clínicos e laboratoriais básicos.
 
